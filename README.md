@@ -53,6 +53,7 @@ cd $ROOT/CIEN
 python test.py --config_file default_CIEN --dataset LISAP_test --with_nms True
 ```
 Then the results can be found in `$ROOT/CIEN/data/result/default_CIEN`.
+
 3. Testing using GT:
 ```shell
 cd $ROOT/LWEN
