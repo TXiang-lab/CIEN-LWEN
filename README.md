@@ -23,14 +23,7 @@ python setup.py build develop
 ```
 ### Download the LISAP dataset
 We provide a **large-scale** dataset, LISAP(Liveweight and Instance Segmentation Annotation of Pigs), which
-can be download [here](https://ttttt.link/room/67297c70a9b9c). Due to the large scale of this dataset, we split it into 8 items.
-Organize them as `$ROOT/LISAP` in this project:
-```shell
-#download the 8 items and put them in $ROOT
-cat LISAP.tar* > LISAP.tar
-tar -xf LISAP.tar
-```
-Or, the full LISAP can be downloaded directly via [BaiduNetdisk](https://pan.baidu.com/s/1pTzheIyYFX-LRDYEtta4kw?pwd=hzau).
+can be download through [Sciencedb](https://doi.org/10.57760/sciencedb.01b3v) (supports direct download or FTP) or [BaiduNetdisk](https://pan.baidu.com/s/1pTzheIyYFX-LRDYEtta4kw?pwd=hzau).
 
 Note: There are total 39 pigs in `weight_data.csv`. In LISAP, we only annotated **No.27~39**, because others pigs were
 kept in other pens(the installation height were a little different). And **No.40** means the indeterminate ID.
@@ -40,7 +33,7 @@ kept in other pens(the installation height were a little different). And **No.40
 ---
 
 ### Testing with CIEN
-1. The pretrained model can be downloaded [here](https://tmp.link/f/67281ed4da45b) or [BaiduNetdisk](https://pan.baidu.com/s/1h1I7CYlEUrzdpTUvpAYP-A?pwd=hzau). Organize it as `$ROOT/CIEN/data/Trained_CIEN.pth`.
+1. The pretrained model can be downloaded through [Sciencedb](https://doi.org/10.57760/sciencedb.01b3v) (supports direct download or FTP) or [BaiduNetdisk](https://pan.baidu.com/s/1h1I7CYlEUrzdpTUvpAYP-A?pwd=hzau). Organize it as `$ROOT/CIEN/data/Trained_CIEN.pth`.
 2. Test:
 ```shell
 cd $ROOT/CIEN
@@ -53,13 +46,14 @@ python test.py --config_file default_CIEN --with_nms True --type speed
 ```
 
 ### Testing with LWEN
-1. The pretrained model can be downloaded [here](https://tmp.link/f/67281f1df3154) or [BaiduNetdisk](https://pan.baidu.com/s/1QxtBUu3uJlStN3yZusgBPg?pwd=hzau). Organize it as `$ROOT/LWEN/data/Trained_LWEN.pth`.
+1. The pretrained model can be downloaded through [Sciencedb](https://doi.org/10.57760/sciencedb.01b3v) (supports direct download or FTP) or [BaiduNetdisk](https://pan.baidu.com/s/1QxtBUu3uJlStN3yZusgBPg?pwd=hzau). Organize it as `$ROOT/LWEN/data/Trained_LWEN.pth`.
 2. Obtain contour information via CIEN:
 ```shell
 cd $ROOT/CIEN
 python test.py --config_file default_CIEN --dataset LISAP_test --with_nms True
 ```
 Then the results can be found in `$ROOT/CIEN/data/result/default_CIEN`.
+
 3. Testing using GT:
 ```shell
 cd $ROOT/LWEN
