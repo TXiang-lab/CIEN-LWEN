@@ -18,6 +18,7 @@ pip install -r requirements.txt
 ROOT=/path/to/CIEN-LWEN
 cd $ROOT/CIEN/network
 git clone https://github.com/jinfagang/DCNv2_latest.git
+cd DCNv2_latest
 git checkout fa9b2fd740ced2a22e0e7e913c3bf3934fd08098
 python setup.py build develop
 ```
