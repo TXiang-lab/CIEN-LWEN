@@ -14,7 +14,7 @@ parser = argparse.ArgumentParser()
 
 parser.add_argument("--config_file", default='default_CIEN')
 parser.add_argument("--checkpoint", default='data/Trained_CIEN.pth', help='/path/to/model_weight.pth')
-parser.add_argument("--dataset", default='mini_LISAP_Test', help='test dataset name')
+parser.add_argument("--dataset", default='mini_LISAP_test', help='test dataset name')
 parser.add_argument("--with_nms", default=False, type=bool,
                     help='if True, will use nms post-process operation', choices=[True, False])
 parser.add_argument("--eval", default='segm', help='evaluate the segmentation or detection result',
